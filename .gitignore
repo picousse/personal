@@ -4,3 +4,6 @@
 # Hugo
 /resources/
 public/
+
+# Orca/agent worktrees
+.worktrees/
