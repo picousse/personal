@@ -6,15 +6,15 @@ title: Pieter Coussement
 superuser: true
 
 # Role/position
-role: Team Lead R&D / Data engineer
+role: Data Engineer
 
 # Organizations/Affiliations
 organizations:
-- name: Inbiose
-  url: https://inbiose.com/en
+- name: ML6
+  url: https://www.ml6.eu/
 
 # Short bio (displayed in user profile at end of posts)
-bio: Syn/SysBio-engeneer interested in automation. Let the data flow.
+bio: Syn/SysBio engineer interested in automation. Let the data flow.
 
 interests:
 - Biotech
@@ -65,13 +65,11 @@ highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
-user_groups:
-- Researchers
-- Visitors
+user_groups: []
 ---
 
-Born as a true generalist, I choose to learn a lot about DNA/biology. I'm currently leading an R&D team
-I'm a bio engineer, holding a PhD in metabolic engineering, covering the fields of synthetic and systems biology. This training thought me a lot on biology, project planning and analytical thinking.
-Along the way I learned quite a bit of data(-engineering): data collection/storing data/extracting and parsing data/data visualisation. I know my way in R and python, (No)SQL databases, shiny, Flask, scheduler, kafka,...
+Born as a true generalist, I choose to learn a lot about DNA/biology.
+I'm a bio engineer, holding a PhD in metabolic engineering, covering the fields of synthetic and systems biology. This training taught me a lot about biology, project planning and analytical thinking.
+Along the way I learned quite a bit about data(-engineering): data collection/storing data/extracting and parsing data/data visualisation. I know my way in R and python, (No)SQL databases, shiny, Flask, scheduler, kafka,...
 
 I have an interest in data science, automation, robotics and sports.
