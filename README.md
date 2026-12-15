@@ -1,41 +1,46 @@
-create new blogpost:
+# Pieter Coussement — personal website
 
+My personal site: bio, experience, skills and occasional blog posts.
+
+Built with [Hugo](https://gohugo.io) and the
+[Wowchemy / HugoBlox Academic theme](https://wowchemy.com) (Bootstrap-based,
+installed as a Hugo module), deployed on Netlify.
+
+## Local development
+
+Requires [Hugo extended](https://gohugo.io/getting-started/installing/)
+(>= 0.126) and [Go](https://go.dev) (for Hugo modules).
+
+```bash
+hugo server --disableFastRender   # dev server with live reload
+hugo --gc --minify                # production build into public/
 ```
-hugo new  --kind post post/my-article-name
+
+Theme code lives in the Hugo module cache (`hugo mod get/ tidy` to update
+`github.com/HugoBlox/hugo-blox-builder/modules/blox-bootstrap/v5`).
+
+## Content
+
+- `content/home/` — homepage widgets (about, skills, experience, posts).
+  Widgets prefixed with `.` are deactivated examples kept for reference.
+- `content/authors/Pieter/` — my profile (bio, avatar, social links).
+- `content/post/` — blog posts.
+- `config/_default/` — site configuration (`config.toml`, `params.toml`,
+  `menus.toml`, `languages.toml`).
+- `data/themes/pc_theme.toml` — color theme.
+
+New post:
+
+```bash
+hugo new --kind post post/my-article-name
 ```
 
+## Deployment
 
+Netlify builds `master` on push (see `netlify.toml`); a GitHub Actions
+workflow (`.github/workflows/build.yml`) runs the same build on every PR.
 
+## License
 
-<p align="center"><a href="https://wowchemy.com" target="_blank" rel="noopener"><img src="https://wowchemy.com/img/logo_200px.png" alt="Wowchemy Website Builder"></a></p>
-
-# Academic Template for [Hugo](https://github.com/gohugoio/hugo)
-
-The Hugo **Academic Resumé Template** empowers you to create your job-winning online resumé and showcase your academic publications.
-
-[Check out the latest demo](https://academic-demo.netlify.app) of what you'll get in less than 10 minutes, or [view the showcase](https://wowchemy.com/user-stories/).
-
-[**Wowchemy**](https://wowchemy.com) makes it easy to create a beautiful website for free. Edit your site in Markdown, Jupyter, or RStudio (via Blogdown), generate it with Hugo, and deploy with GitHub or Netlify. Customize anything on your site with widgets, themes, and language packs.
-
-- 👉 [**Get Started**](https://wowchemy.com/docs/install/)
-- 📚 [View the **documentation**](https://wowchemy.com/docs/)
-- 💬 [Chat with the **Wowchemy community**](https://discord.gg/z8wNYzb) or [**Hugo community**](https://discourse.gohugo.io)
-- 🐦 Twitter: [@wowchemy](https://twitter.com/wowchemy) [@GeorgeCushen](https://twitter.com/GeorgeCushen) [#MadeWithWowchemy](https://twitter.com/search?q=(%23MadeWithWowchemy%20OR%20%23MadeWithAcademic)&src=typed_query)
-- 💡 [Request a **feature** or report a **bug** for _Wowchemy_](https://github.com/wowchemy/wowchemy-hugo-modules/issues)
-- ⬆️ **Updating Wowchemy?** View the [Update Guide](https://wowchemy.com/docs/update/) and [Release Notes](https://wowchemy.com/updates/)
-
-## Crowd-funded open-source software
-
-To help us develop this template and software sustainably under the MIT license, we ask all individuals and businesses that use it to help support its ongoing maintenance and development via sponsorship.
-
-### [❤️ Click here to unlock rewards with sponsorship](https://wowchemy.com/plans/)
-
-## Ecosystem
-
-* **[Wowchemy Admin](https://github.com/wowchemy/wowchemy-admin/):** An admin tool to import publications from BibTeX
-
-[![Screenshot](https://raw.githubusercontent.com/wowchemy/wowchemy-hugo-modules/master/academic.png)](https://wowchemy.com)
-
-<!--
-[![Analytics](https://ga-beacon.appspot.com/UA-78646709-2/academic-kickstart/readme?pixel)](https://github.com/igrigorik/ga-beacon)
--->
+The site content is mine. The underlying theme is MIT licensed
+(see `LICENSE.md`, copyright George Cushen / Wowchemy).
