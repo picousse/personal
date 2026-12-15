@@ -19,7 +19,7 @@ date_format = "Jan 2006"
 #   Begin/end multi-line descriptions with 3 quotes `"""`.
 
 [[experience]]
-  title = "Date Engineer"
+  title = "Data Engineer"
   company = "ml6"
   company_url = "https://www.ml6.eu/"
   location = "Ghent - Belgium"
@@ -32,7 +32,7 @@ date_format = "Jan 2006"
   """
 
 [[experience]]
-  title = "Teamlead R&D"
+  title = "Team Lead R&D"
   company = "Inbiose"
   company_url = "https://www.inbiose.com"
   location = "Ghent - Belgium"
@@ -74,8 +74,8 @@ date_format = "Jan 2006"
   company = "Ghent University"
   company_url = ""
   location = "Ghent - Belgium"
-  date_start = "2015-12-31"
-  date_end = "2010-09-01"
+  date_start = "2010-09-01"
+  date_end = "2015-12-31"
   description = """
   Pathways to chito-oligosaccharides production : integrating synthetic biology and metabolic engineering for pathway optimization
 
